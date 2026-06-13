@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    height: 100vh;
+    background:
+        radial-gradient(circle at top,
+            #4f2b75 0%,
+            #28133f 45%,
+            #12091f 100%);
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+}
+
+.password {
+    background-image: url('./image/bgcelju.png');
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+.password-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.title-password h1 {
+    font-size: 24px;
+    text-align: center;
+    color: #7e22ce;
+    font-weight: 600;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+.hint p {
+    color: #7e22ce;
+    margin: 0 0 20px;
+    font-weight: 200;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+.otp-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.otp-input {
+    width: 60px;
+    height: 60px;
+    border: 2px solid #d8b4fe;
+    border-radius: 16px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    outline: none;
+    background: #fff9;
+    color: #7e22ce;
+}
+
+.otp-input:focus {
+    border-color: #c084fc;
+    box-shadow: 0 0 10px rgba(192, 132, 252, 0.4);
+}
+
+.number-pad {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.number-button {
+    width: 70px;
+    height: 70px;
+    border: 2px solid #d8b4fe;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 600;
+    cursor: pointer;
+    background: #fff9;
+    color: #7e22ce;
+}
+
+.quote-box{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:85%;
+    max-width:350px;
+    z-index:100;
+    text-align:center;
+    color:white;
+
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    padding:25px;
+    border-radius:30px;
+}
+
+.quote-box h1{
+    margin-bottom:15px;
+    font-size: 22px;
+}
+
+.quote-box p{
+    line-height:1.8;
+    color:rgba(255,255,255,.85);
+}
+
+#rain-container{
+    position:absolute;
+    inset:0;
+}
+
+.polaroid{
+    position:absolute;
+    width:110px;
+    height:130px;
+    background:white;
+
+    padding:8px 8px 20px;
+    border-radius:12px;
+
+    box-shadow:
+    0 20px 30px rgba(0,0,0,.25);
+
+    animation:fall linear forwards;
+}
+
+.polaroid img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+@keyframes fall{
+    from{
+        transform:
+        translateY(-200px)
+        rotate(var(--rotate));
+    }
+
+    to{
+        transform:
+        translateY(120vh)
+        rotate(calc(var(--rotate) + 30deg));
+    }
+}
+
+.star{
+    position:absolute;
+    width:4px;
+    height:4px;
+    background:white;
+    border-radius:50%;
+
+    box-shadow:
+    0 0 10px white,
+    0 0 20px white;
+
+    animation:blink 2s infinite;
+}
+
+.star:nth-child(1){
+    left:20%;
+    top:15%;
+}
+
+.star:nth-child(2){
+    left:75%;
+    top:25%;
+}
+
+.star:nth-child(3){
+    left:55%;
+    top:10%;
+}
+
+@keyframes blink{
+    50%{
+        opacity:.3;
+    }
+}
