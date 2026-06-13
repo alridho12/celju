@@ -12,7 +12,7 @@ if (inputs.length && numberButtons.length && form) {
         button.addEventListener("click", () => {
             const value = button.textContent.trim();
 
-            if (value.toLowerCase() === "delete") {
+            if (value.toLowerCase() === "del") {
                 if (currentIndex > 0) {
                     currentIndex--;
                     inputs[currentIndex].value = "";
@@ -20,7 +20,7 @@ if (inputs.length && numberButtons.length && form) {
                 return;
             }
 
-            if (value.toLowerCase() === "submit") {
+            if (value.toLowerCase() === "sub") {
                 return;
             }
 
